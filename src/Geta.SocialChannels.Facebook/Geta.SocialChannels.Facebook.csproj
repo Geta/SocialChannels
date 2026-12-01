@@ -8,6 +8,7 @@
         <AssemblyVersion>2.0.1</AssemblyVersion>
         <FileVersion>2.0.1</FileVersion>
         <Description>Retrieves feed and account information from Facebook </Description>
+        <PackageTags>Geta;Foundation;Social;Channels;Facebook</PackageTags>
         <PackageVersion>2.0.1</PackageVersion>
     </PropertyGroup>
 
@@ -16,7 +17,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+      <PackageReference Include="Newtonsoft.Json" Version="[13.0.3, 14.0)" />
     </ItemGroup>
 
 </Project>

@@ -1,0 +1,9 @@
+<Project>
+    <PropertyGroup>
+        <PackageProjectUrl>https://github.com/Geta/SocialChannels</PackageProjectUrl>
+        <PackageIconUrl>https://cdn.geta.no/opensource/icons/Geta-logo-3.png</PackageIconUrl>
+        <RepositoryUrl>https://github.com/Geta/SocialChannels.git</RepositoryUrl>
+        <RepositoryType>git</RepositoryType>
+        <NoWarn>$(NoWarn);NU5048</NoWarn>
+    </PropertyGroup>
+</Project>
