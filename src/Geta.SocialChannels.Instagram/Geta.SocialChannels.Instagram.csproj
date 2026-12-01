@@ -6,6 +6,7 @@
         <Authors>Geta Digital</Authors>
         <Description>Retrieves media from Instagram </Description>
         <Company>Geta Digital</Company>
+        <PackageTags>Geta;Foundation;Social;Channels;Instagram</PackageTags>
         <PackageVersion>2.0.1</PackageVersion>
         <AssemblyVersion>2.0.1</AssemblyVersion>
         <FileVersion>2.0.1</FileVersion>
@@ -16,7 +17,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+      <PackageReference Include="Newtonsoft.Json" Version="[13.0.3, 14.0)" />
     </ItemGroup>
 
 </Project>
